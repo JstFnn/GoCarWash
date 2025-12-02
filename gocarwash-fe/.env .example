@@ -1,0 +1,12 @@
+# =========================
+# VITE CLIENT ENV EXAMPLE
+# =========================
+
+# Base URL API backend
+VITE_API_URL=http://localhost:3000/api
+
+# Environment type
+VITE_ENV=development
+
+# (Opsional) jika nanti pakai Midtrans Snap di frontend
+VITE_MIDTRANS_CLIENT_KEY=your_midtrans_client_key_here
